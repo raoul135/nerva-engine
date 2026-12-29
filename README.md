@@ -2,12 +2,30 @@
 
 # Nerva Engine
 
+**[Advanced demo · Perfect on 328 tables. Would you ship it?](https://raoul.pages.dev/nerva-engine#advanced)** · [Recorded measurements](measurement.json)
+
 **[Can you spot the changed number?](#check-the-citation-yourself)** The source says **18 litres**. A draft says **81 litres**. This standalone Python example checks the exact words and location in a fictional record.
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/example-phone.png">
   <img src="assets/example.png" alt="The local comparison highlights 18 litres in the source while the proposed 81 litres fails at positions 29 through 37.">
 </picture>
+
+## Field test
+
+Qwen3 Coder Next recommended a layout rule twice. It looked perfect on 328 familiar tables, yet Python caught 10 regressions on separate control interpretations.
+
+I replayed eight new tables with two intended interpretations each. The layout rule got 8/16. Supplying the intended label gave 16/16. The experiment still held 160 blocks for review.
+
+Try resolving a fare for Elm. Two trips have exact quotations but different fares. The exercise uses the [span verifier](verify.py) on a fictional table. The full evolution experiment remains private.
+
+Run the focused checks from the repository root with Python 3.12.
+
+```sh
+python -m unittest discover -s tests -p test_advanced_case.py -v
+```
+
+[Read the checks](tests/test_advanced_case.py) · [Scope and limitations](measurement.json)
 
 ## Check the citation yourself
 
